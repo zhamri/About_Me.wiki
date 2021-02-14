@@ -1,4 +1,3 @@
-## Professional Certification
 
 1. Oracle Certified Associate (OCA) - Oracle Database 11g Administrator
 1. Sun Certified Java Programmer (SCJP)
