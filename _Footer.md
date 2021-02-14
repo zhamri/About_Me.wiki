@@ -1,4 +1,4 @@
-Dr. ZHAMRI CHE ANI  
+ZHAMRI CHE ANI  
 School of Computing  
 Universiti Utara Malaysia  
 06010 Sintok, Kedah, Malaysia.  
