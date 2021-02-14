@@ -1,7 +1,7 @@
-Zhamri Che Ani
+ZHAMRI CHE ANI  
 
-School of Computing
-Universiti Utara Malaysia
-06010 Sintok, Kedah, Malaysia.
+School of Computing  
+Universiti Utara Malaysia  
+06010 Sintok, Kedah, Malaysia.  
 
 email: zhamri@uum.edu.my
