@@ -15,7 +15,8 @@ Kedah, Malaysia.
 
 ## Education
 
-1. PhD in Information Technology, Universiti Teknologi Petronas, Malaysia.
+1. PhD in Information Technology, Universiti Teknologi Petronas, Malaysia.   
+   __Title__: *A UCP-Based Framework for Designing Software Effort Estimation Program Using Object-Oriented Approach*.
 1. Master of Science (Computer Science – Software Engineering), Universiti Teknologi Malaysia.
 1. Bachelor of Information Technology (Hons.), Universiti Utara Malaysia.
 1. Matrikulasi, Universiti Utara Malaysia.
