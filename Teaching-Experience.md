@@ -1,0 +1,24 @@
+## Master Level
+
+1. Advanced Programming (JAVA)
+1. Advanced Database System (Oracle)
+1. Database Application Development (Oracle)
+1. Mobile Internet Programming
+1. IT for Managers
+
+## First Degree Level
+
+1. Real-Time Programming (JAVA)
+1. Software Engineering
+1. System Programming (Unix & C)
+1. Web Engineering (J2EE)
+1. Testing and Software Quality Assurance
+1. Database System & Information Retrieval (Oracle)
+1. System Analysis & Design (UML)
+1. Decision Support System
+1. Data Structures & Algorithm Analysis
+1. Operating Systems (UNIX)
+1. Programming Languages
+1. Basic Programming (JAVA)
+1. Advanced Programming (JAVA)
+1. Computer Application in Management
