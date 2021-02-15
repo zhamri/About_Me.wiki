@@ -4,8 +4,8 @@
 1. Ani, Z. C., Basri, S., and Sarlan, A. (2015). Validating reusability of software projects using object-oriented design metrics. In Information Science and Applications, pages 845–850. Springer
 1. Ani, Z. C. and Basri, S. (2013). A case study of effort estimation in agile software development using use case points. Sci.Int.(Lahore), 25(4):1111–1115
 1. Ani, Z. C. and Basri, S. (2013). A web-based tool support for automating software effort estimation. In Information Systems International Conference (ISICO), Bali, Indonesia
-1. Ani, Z. C., Nordin, N., Hashim, N., & Zainol, A. (2011). Effort estimation in agile software development using objectmetrix: A case study. In 2nd International Conference on Software Engineering and Application (pp. 29-32).
+1. Ani, Z. C., Nordin, N., Hashim, N., & Zainol, A. (2011). Effort estimation in agile software development using objectmetrix: A case study. In 2nd International Conference on Software Engineering and Application, Singapore
 1. Ani, Z. C., Yasin, A., Husin, M. Z., & Hamid, Z. A. (2010). A method for group formation using genetic algorithm. International Journal on Computer Science and Engineering, 2(9), 3060-3064.
-
+1. Ani, Z. C., Husin, M. Z., Khongkaew, O. (2005). Group formation using shortest path approach. In 1st Malaysian Software Engineering Conference (MySec’05), Penang, Malaysia
 
 
