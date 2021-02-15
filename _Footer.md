@@ -1,4 +1,4 @@
-[ [Teaching](https://github.com/zhamri/About_Me/wiki/Teaching-Experience) ]  [[Publication](https://github.com/zhamri/About_Me/wiki/Publications)]  [[Consultation](https://github.com/zhamri/About_Me/wiki/Consultation-&-Recognition)]  [[Award](https://github.com/zhamri/About_Me/wiki/Awards-Received)]
+[ [Home](https://github.com/zhamri/About_Me/wiki) ] [ [Teaching](https://github.com/zhamri/About_Me/wiki/Teaching-Experience) ]  [ [Publication](https://github.com/zhamri/About_Me/wiki/Publications) ]  [ [Consultation](https://github.com/zhamri/About_Me/wiki/Consultation-&-Recognition) ]  [ [Award](https://github.com/zhamri/About_Me/wiki/Awards-Received) ]
 
 ZHAMRI BIN CHE ANI  
 School of Computing  
