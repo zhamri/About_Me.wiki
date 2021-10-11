@@ -5,6 +5,7 @@
 1. Database Application Development (Oracle)
 1. Mobile Internet Programming
 1. IT for Managers
+1. Software Quality Measurement
 
 ## First Degree Level
 
