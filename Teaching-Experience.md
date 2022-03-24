@@ -6,6 +6,7 @@
 1. Mobile Internet Programming
 1. IT for Managers
 1. Software Quality Measurement
+1. Object-oriented Programming Development (Java)
 
 ## First Degree Level
 
