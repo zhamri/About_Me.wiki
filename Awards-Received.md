@@ -1,8 +1,11 @@
-1. __Gold Prize__, Seoul International Invention Fair (SIIF2010) - Title: QuickGroup-A Tool for Automating Group
-Formation using Genetic Algorithm
-1. __Gold Medalist__, Malaysia Technology Expo (MTE2010) - Title: Group Formation using Genetic Algorithm
-1. __Silver Medalist__, 21st International Invention,Innovation & Technology Exhibition (ITEX2010) - Title: Harimau-SMS
-1. __Bronze Medalist__, 21st International Invention,Innovation & Technology Exhibition (ITEX2010) - Title: 2G-Evalusy: Global Group Evaluation System
-1. __Silver Medalist__, Malaysia Technology Expo (MTE2009) - Title: Real-time Programmer Monitoring System
-1. Excellent Service Award, UUM (2004)
-1. Scholarship from Malaysia Airlines System (1997)
+1. __Gold Prize__, Seoul International Invention Fair, 2010 (Title: QuickGroup-A Tool for Automating Group Formation using Genetic Algorithm), awarded by Korea Invention Promotion Association.
+2. __Gold Medal__, Malaysia Technology Expo (MTE), 2010 (Title: Group Formation using Genetic Algorithm), awarded by Malaysian Association of Research Scientists.
+3. __Champion Special Award__ from IEEE Computational Intelligence Society Malaysia Chapter, 2022 (Title: Rogue Data Rectification System (RDRS) for Practicum), awarded by IEEE CIS Malaysia Chapter.
+4. __Gold Medal__, Innovative Research, Invention and Application (I-RIA), 2022 (Title: Rogue Data Rectification System (RDRS) for Practicum), awarded by Universiti Utara Malaysia.
+5. __Silver Medal__, 21st International Invention, Innovation & Technology Exhibition (ITEX2010), 2010 (Title: Harimau-SMS), awarded by Malaysian Invention and Design Society.
+6. __Silver Medalist__, Malaysia Technology Expo (MTE), 2009 (Title: Real-time Programmer Monitoring System) ), awarded by Malaysian Association of Research Scientists.
+7. __Silver Medal__, Innovative Research, Invention and Application (I-RIA), 2022 (Title: Post-Disaster Control Center System (POST-DCCS)), awarded by Universiti Utara Malaysia.
+8. __Bronze Medalist__, 21st International Invention, Innovation & Technology Exhibition (ITEX2010), 2010 (Title: 2G-Evalusy: Global Group Evaluation System), awarded by Malaysian Invention and Design Society.
+9. __Bronze Medalist__, 5th International Innovation, Design and Articulation (i-IDeATM2020), 2021 (Title: Group Chain Inspection Plan System (GChIPS)), awarded by Research, Industry, Community and Alumni Network (RICAN) UiTM Perlis.
+10. UUM Excellent Service Award for the year 2004.
+11. Scholarship awarded by Malaysia Airlines System (MAS) for the year 1997.
