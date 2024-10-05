@@ -9,3 +9,4 @@
 9. __Bronze Medalist__, 5th International Innovation, Design and Articulation (i-IDeATM2020), 2021 (Title: Group Chain Inspection Plan System (GChIPS)), awarded by Research, Industry, Community and Alumni Network (RICAN) UiTM Perlis.
 10. UUM Excellent Service Award for the year 2004.
 11. Scholarship awarded by Malaysia Airlines System (MAS) for the year 1997.
+12. Best Paper Award, KMICe2024 (Title: Scalable Big Data Architecture: Improving Data Management at MoHE), awarded by KMICe2024.
