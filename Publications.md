@@ -1,4 +1,4 @@
-1. Ani, Z. C., Hamid, Z. A., & Zhamri, N. N. (2023, September). The Recent Trends of Research on GitHub Copilot: A Systematic Review. In International Conference on Computing and Informatics (pp. 355-366). Singapore: Springer Nature Singapore.
+1. Ani, Z. C., Hamid, Z. A., & Zhamri, N. N. (2023). The Recent Trends of Research on GitHub Copilot: A Systematic Review. In International Conference on Computing and Informatics (pp. 355-366). Singapore: Springer Nature Singapore.
 1. Ani, Z. C., Basri, S., Sarlan, A., Hashim, N. L., and Harun, H. (2018). Evaluating the quality of ucp-based framework using ck metrics. International Journal of Advanced Computer Science and Applications, 9(11):624–631
 1. Ani, Z. C., Basri, S., and Sarlan, A. (2018). A framework for designing ucp-based effort estimation. Advanced Science Letters, 24(2):995–998
 1. Ani, Z., Basri, S., and Sarlan, A. (2017). A reusability assessment of ucp-based effort estimation framework using object-oriented approach. Journal of Telecommunication, Electronic and Computer Engineering, 9(3-5):111–114
