@@ -7,6 +7,7 @@
 7. __Silver Medal__, Innovative Research, Invention and Application (I-RIA), 2022 (Title: Post-Disaster Control Center System (POST-DCCS)), awarded by Universiti Utara Malaysia.
 8. __Bronze Medalist__, 21st International Invention, Innovation & Technology Exhibition (ITEX2010), 2010 (Title: 2G-Evalusy: Global Group Evaluation System), awarded by Malaysian Invention and Design Society.
 9. __Bronze Medalist__, 5th International Innovation, Design and Articulation (i-IDeATM2020), 2021 (Title: Group Chain Inspection Plan System (GChIPS)), awarded by Research, Industry, Community and Alumni Network (RICAN) UiTM Perlis.
-10. UUM Excellent Service Award for the year 2004.
-11. Scholarship awarded by Malaysia Airlines System (MAS) for the year 1997.
-12. Best Paper Award, KMICe2024 (Title: Scalable Big Data Architecture: Improving Data Management at MoHE), awarded by KMICe2024.
+10. __UUM Excellent Service Award__ for the year 2004.
+11. __Scholarship awarded by Malaysia Airlines System (MAS)__ for the year 1997.
+12. __Best Paper Award__, KMICe2024 (Title: Scalable Big Data Architecture: Improving Data Management at MoHE), awarded by KMICe2024.
+13. __Pingat Perkhidmatan Setia (P.P.S)__, 2024, awarded by Duli Yang Maha Mulia Tuanku Al-Aminul Karim Sultan Sallehuddin ibni Almarhum Sultan Badlishah (Sultan Kedah).
