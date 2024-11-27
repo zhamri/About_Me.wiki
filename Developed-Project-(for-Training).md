@@ -1,4 +1,3 @@
-## Public Project Developed for Training
 1. [ucpbased: A Java Library for UCP-Based Software Effort Estimation](https://github.com/zhamri/ucpbased) `Java`
 1. [A web application for ISIDM](https://www.isidmsqs.com) `Python`
 1. [A python package to calculate TNB electricity](https://pypi.org/project/tnb-bill/) `Python`
