@@ -11,3 +11,4 @@
 11. __Scholarship awarded by Malaysia Airlines System (MAS)__ for the year 1997.
 12. __Best Paper Award__, KMICe2024 (Title: Scalable Big Data Architecture: Improving Data Management at MoHE), awarded by KMICe2024.
 13. __Pingat Perkhidmatan Setia (P.P.S)__, 2024, awarded by Duli Yang Maha Mulia Tuanku Al-Aminul Karim Sultan Sallehuddin ibni Almarhum Sultan Badlishah (Sultan Kedah).
+14. __Anugerah Setia Berkhidmat__, 2023, awarded by Dean, School of Computing, UUM.
