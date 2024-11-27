@@ -1,3 +1,4 @@
+1. Ani, Z. C., Baharom, F., Mohd, H., Yusof, Y., and Saip, M. A. (2024), Scalable Big Data Architecture: Improving Data Management at MoHE. In Knowledge Management International Conference (KMICe2024). Putrajaya, Malaysia.
 1. Ani, Z. C., Hamid, Z. A., & Zhamri, N. N. (2023). The Recent Trends of Research on GitHub Copilot: A Systematic Review. In International Conference on Computing and Informatics (pp. 355-366). Singapore: Springer Nature Singapore.
 1. Ani, Z. C., Basri, S., Sarlan, A., Hashim, N. L., and Harun, H. (2018). Evaluating the quality of ucp-based framework using ck metrics. International Journal of Advanced Computer Science and Applications, 9(11):624–631
 1. Ani, Z. C., Basri, S., and Sarlan, A. (2018). A framework for designing ucp-based effort estimation. Advanced Science Letters, 24(2):995–998
