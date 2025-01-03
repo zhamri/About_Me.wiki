@@ -1,5 +1,6 @@
 1. Technical Committee of MyMoheS Big Data (2024), Ministry of Higher Education (Malaysia).
 1. Facilitator, Bengkel Pemantapan Kualiti Data Sistem MyMoheS Universiti Awam 2024, Ministry of Higher Education (Malaysia).
+1. Facilitator, Bengkel Penambahbaikan Kaedah dan Penghantaran Data Sistem MyMoheS Universiti Awam 2024, Ministry of Higher Education (Malaysia).
 1. Facilitator, Python Programming, Matriculation Computer Science Programme (Northern Zone) 2024, Sponsored by Ministry of Education (Malaysia).
 1. Trainer for Data Analysis using Python Programming (2023), Sponsored by the Department of Statistics Malaysia (Kedah Branch), Ministry of Economy (Malaysia).
 1. Penilai Pakar Bidang Anugerah Buku Karya Asli 2018, Universiti Teknology Malaysia (UTM).
