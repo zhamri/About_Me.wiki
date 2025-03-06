@@ -9,9 +9,9 @@
 9. __Bronze Medalist__, 5th International Innovation, Design and Articulation (i-IDeATM2020), 2021 (Title: Group Chain Inspection Plan System (GChIPS)), awarded by Research, Industry, Community and Alumni Network (RICAN) UiTM Perlis.
 10. __UUM Excellent Service Award__ for the year 2004.
 11. __Scholarship awarded by Malaysia Airlines System (MAS)__ for the year 1997.
-12. __Best Paper Award__, KMICe2024 (Title: Scalable Big Data Architecture: Improving Data Management at MoHE), awarded by KMICe2024.
-13. __Pingat Perkhidmatan Setia (P.P.S)__, 2024, awarded by Duli Yang Maha Mulia Tuanku Al-Aminul Karim Sultan Sallehuddin ibni Almarhum Sultan Badlishah (Sultan Kedah).
-14. __Anugerah Setia Berkhidmat__, 2023, awarded by Dean, School of Computing, UUM.
+12. __Anugerah Setia Berkhidmat__, 2023, awarded by Dean, School of Computing, UUM.
+13. __Best Paper Award__, KMICe2024 (Title: Scalable Big Data Architecture: Improving Data Management at MoHE), awarded by KMICe2024.
+14. __Pingat Perkhidmatan Setia (P.P.S)__, 2024, awarded by Duli Yang Maha Mulia Tuanku Al-Aminul Karim Sultan Sallehuddin ibni Almarhum Sultan Badlishah (Sultan Kedah).
 15. __Anugerah Setia Berkhidmat (25 Tahun)__, 2024, awarded by Dean, School of Computing, UUM.
 16. __Anugerah Projek Konsultasi__, 2024, awarded by Dean, School of Computing, UUM.
 17. __Anugerah Kecemerlangan__, 2024, awarded by Dean, School of Computing, UUM.
