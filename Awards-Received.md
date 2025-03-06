@@ -12,3 +12,6 @@
 12. __Best Paper Award__, KMICe2024 (Title: Scalable Big Data Architecture: Improving Data Management at MoHE), awarded by KMICe2024.
 13. __Pingat Perkhidmatan Setia (P.P.S)__, 2024, awarded by Duli Yang Maha Mulia Tuanku Al-Aminul Karim Sultan Sallehuddin ibni Almarhum Sultan Badlishah (Sultan Kedah).
 14. __Anugerah Setia Berkhidmat__, 2023, awarded by Dean, School of Computing, UUM.
+15. __Anugerah Setia Berkhidmat (25 Tahun)__, 2024, awarded by Dean, School of Computing, UUM.
+16. __Anugerah Projek Konsultasi__, 2024, awarded by Dean, School of Computing, UUM.
+17. __Anugerah Kecemerlangan__, 2024, awarded by Dean, School of Computing, UUM.
