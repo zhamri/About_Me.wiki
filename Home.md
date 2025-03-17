@@ -31,3 +31,4 @@ Kedah, Malaysia.
 1. Anaconda Python for Data Science Professional Certificate
 1. Docker Foundations Professional Certificate
 1. Career Essentials in GitHub Professional Certificate
+1. Atlassian Agile Project Management Professional Certificate
