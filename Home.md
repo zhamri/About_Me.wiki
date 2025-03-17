@@ -30,3 +30,4 @@ Kedah, Malaysia.
 1. EC-Council Certified Security Specialist (ECSS)
 1. Anaconda Python for Data Science Professional Certificate
 1. Docker Foundations Professional Certificate
+1. Career Essentials in GitHub Professional Certificate
