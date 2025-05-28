@@ -15,3 +15,4 @@
 15. __Anugerah Setia Berkhidmat (25 Tahun)__, 2024, awarded by Dean, School of Computing, UUM.
 16. __Anugerah Projek Konsultasi__, 2024, awarded by Dean, School of Computing, UUM.
 17. __Anugerah Kecemerlangan__, 2024, awarded by Dean, School of Computing, UUM.
+18. __Anugerah Perkhidmatan Cemerlang (APC)__, 2024, awarded by Vice Canselor UUM.
