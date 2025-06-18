@@ -11,9 +11,9 @@
 ## First Degree Level
 
 1. Real-Time Programming (JAVA)
+1. Web Engineering (Spring Boot & Angular)
 1. Software Engineering
 1. System Programming (Unix & C)
-1. Web Engineering (J2EE)
 1. Testing and Software Quality Assurance
 1. Database System & Information Retrieval (Oracle)
 1. System Analysis & Design (UML)
