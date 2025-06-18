@@ -1,4 +1,4 @@
-1. __Ani, Z. C.__, Baharom, F., Mohd, H., Yusof, Y., and Saip, M. A. (2024), _Scalable Big Data Architecture: Improving data management at MoHE_. In Knowledge Management International Conference (KMICe2024). Putrajaya, Malaysia.
+1. __Ani, Z. C.__, Baharom, F., Mohd, H., Yusof, Y., and Saip, M. A. (2025), _Scalable Big Data Architecture: Improving data management at MoHE_. In Knowledge Management International Conference (KMICe). Putrajaya, Malaysia.
 1. __Ani, Z. C.__, Hamid, Z. A., & Zhamri, N. N. (2023). _The recent trends of research on GitHub Copilot: A systematic review_. In International Conference on Computing and Informatics (pp. 355-366). Singapore: Springer Nature Singapore.
 1. __Ani, Z. C.__, Basri, S., Sarlan, A., Hashim, N. L., and Harun, H. (2018). _Evaluating the quality of ucp-based framework using CK metrics_. International Journal of Advanced Computer Science and Applications, 9(11):624–631
 1. __Ani, Z. C.__, Basri, S., and Sarlan, A. (2018). _A framework for designing ucp-based effort estimation_. Advanced Science Letters, 24(2):995–998
