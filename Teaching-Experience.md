@@ -13,6 +13,7 @@
 1. Real-Time Programming (Java)
 1. Web Engineering (Spring Boot & Angular)
 1. Software Engineering
+1. Software Quality Management
 1. System Programming (Unix & C)
 1. Testing and Software Quality Assurance
 1. Database System & Information Retrieval (Oracle)
