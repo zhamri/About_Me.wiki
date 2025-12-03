@@ -10,4 +10,6 @@
 1. __Ani, Z. C.__, Yasin, A., Husin, M. Z., & Hamid, Z. A. (2010). _A method for group formation using genetic algorithm_. International Journal on Computer Science and Engineering, 2(9), 3060-3064.
 1. __Ani, Z. C.__, Husin, M. Z., Khongkaew, O. (2005). _Group formation using shortest path approach_. In 1st Malaysian Software Engineering Conference (MySec’05), Penang, Malaysia
 
-
+## Newspaper Article
+1. __Ani, Z. C.__ (2025, December 2). _Kemahiran perlu ada untuk pembangun perisian di Malaysia_. Berita RTM.  
+https://berita.rtm.gov.my/laporan-khas/kolum/senarai-berita-kolumnis/senarai-artikel/kemahiran-perlu-ada-untuk-pembangun-perisian-di-malaysia
