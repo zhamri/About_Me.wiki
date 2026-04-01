@@ -13,3 +13,4 @@
 ## Newspaper Article
 1. __Ani, Z. C.__ (2025, December 2). _Kemahiran perlu ada untuk pembangun perisian di Malaysia_. Berita RTM.  
 https://berita.rtm.gov.my/laporan-khas/kolum/senarai-berita-kolumnis/senarai-artikel/kemahiran-perlu-ada-untuk-pembangun-perisian-di-malaysia
+1. __Ani, Z. C.__ (2026, March 29). _Pensyarah UUM sertai International Teaching Week di Lithuania_. UUMToday. https://uumtoday.com/education/pensyarah-uum-sertai-international-teaching-week-di-lithuania/
